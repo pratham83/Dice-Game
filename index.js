@@ -15,5 +15,5 @@ if (randNum2 > randNum){
     winner.textContent = "🚩 Player 1 Wins";
 }else{
 
-    winner.textContent = "🚩 It's a Tie refresh again 🚩".
+    winner.textContent = "🚩 It's a Tie refresh again 🚩";
 }
